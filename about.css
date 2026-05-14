@@ -1,0 +1,102 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.about {
+  text-align: center;
+  padding: 50px;
+}
+
+.about h1 {
+  font-size: 3em;
+  color: #ff6600;
+  animation: fadeInDown 2s ease;
+}
+
+.intro {
+  font-size: 1.3em;
+  margin-bottom: 30px;
+  animation: fadeInUp 2s ease;
+}
+
+.mission, .vision {
+  background: #fff;
+  margin: 20px auto;
+  padding: 20px;
+  width: 70%;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  transition: transform 0.5s;
+}
+
+.mission:hover, .vision:hover {
+  transform: scale(1.05);
+}
+
+.team {
+  margin-top: 40px;
+}
+
+.team-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  width: 200px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  transition: transform 0.5s, box-shadow 0.5s;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px #ff6600;
+}
+
+@keyframes fadeInDown {
+  from {opacity:0; transform: translateY(-50px);}
+  to {opacity:1; transform: translateY(0);}
+}
+
+@keyframes fadeInUp {
+  from {opacity:0; transform: translateY(50px);}
+  to {opacity:1; transform: translateY(0);}
+}
+nav {
+  background:#f5e6d3;
+  padding:20px;
+  display:flex;
+  justify-content:center;
+  gap:35px;
+}
+nav a {
+  color:#4a2c2a;
+  text-decoration:none;
+  font-family:'Georgia', serif;
+  font-size:1.2em;
+  position:relative;
+}
+nav a::after {
+  content:"";
+  position:absolute;
+  left:0; bottom:-5px;
+  width:0%; height:2px;
+  background:#8b4513;
+  transition:width 0.3s ease;
+}
+nav a:hover { color:#8b4513; }
+nav a:hover::after { width:100%; }

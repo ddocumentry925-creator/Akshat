@@ -1,0 +1,90 @@
+body {
+  margin:0; font-family:'Open Sans', sans-serif;
+  background:linear-gradient(135deg,#1a3c6e,#2e5984);
+  color:#fff;
+}
+
+nav {
+  background:#0d1b2a;
+  padding:20px;
+  display:flex;
+  justify-content:center;
+  gap:40px;
+}
+nav a {
+  color:#fff; text-decoration:none;
+  font-family:'Cinzel Decorative', serif;
+  font-size:1.1em; position:relative;
+}
+nav a::after {
+  content:""; position:absolute; left:0; bottom:-5px;
+  width:0%; height:2px; background:#ffd700;
+  transition:width 0.3s ease;
+}
+nav a:hover { color:#ffd700; }
+nav a:hover::after { width:100%; }
+
+.contact {
+  text-align:center;
+  padding:60px 20px;
+}
+.contact h1 {
+  font-size:3em; color:#ffd700;
+  animation: fadeInDown 2s ease;
+}
+.intro {
+  font-size:1.2em; margin-bottom:40px;
+  animation: fadeInUp 2s ease;
+}
+
+.contact-container {
+  display:flex; justify-content:center; gap:50px;
+  flex-wrap:wrap;
+}
+
+.contact-info {
+  flex:1; min-width:250px; text-align:left;
+}
+.contact-info h2 { color:#ffd700; margin-top:20px; }
+.social a {
+  margin-right:15px; color:#ffd700;
+  text-decoration:none; transition:color 0.3s;
+}
+.social a:hover { color:#fff; }
+
+.contact-form {
+  flex:1; min-width:300px;
+  display:flex; flex-direction:column; gap:15px;
+}
+.contact-form input, .contact-form textarea {
+  padding:12px; border:none; border-radius:8px;
+  outline:none; font-size:1rem;
+  transition:box-shadow 0.3s;
+}
+.contact-form input:focus, .contact-form textarea:focus {
+  box-shadow:0 0 10px #ffd700;
+}
+.contact-form button {
+  padding:12px; border:none; border-radius:25px;
+  background:#ffd700; color:#1a3c6e;
+  font-weight:bold; cursor:pointer;
+  transition:transform 0.3s, background 0.3s;
+}
+.contact-form button:hover {
+  transform:scale(1.05);
+  background:#fff; color:#1a3c6e;
+}
+
+footer {
+  background:#0d1b2a; color:#fff;
+  text-align:center; padding:20px;
+}
+
+@keyframes fadeInDown {
+  from {opacity:0; transform:translateY(-50px);}
+  to {opacity:1; transform:translateY(0);}
+}
+@keyframes fadeInUp {
+  from {opacity:0; transform:translateY(50px);}
+  to {opacity:1; transform:translateY(0);}
+}
